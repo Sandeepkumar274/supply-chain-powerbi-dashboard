@@ -45,8 +45,8 @@ Improve SLA Fulfillment: Prioritize Road/Air for time-sensitive orders and expan
 Strengthen Quality Control: Clear the 41 pending SKU inspections, block failed batches (36 SKUs) from dispatch, and initiate a corrective action review with Supplier 5.
 
 Prevent Stockouts: Establish dynamic safety stock and reorder thresholds for high-velocity Skincare and Haircare SKUs currently in Critical Low inventory.
-
 📂 Repository Files
+
 <img width="637" height="356" alt="overview" src="https://github.com/user-attachments/assets/8ca86fd7-9bcf-46f5-acb1-205b1d7b7b76" />
 <img width="635" height="359" alt="inventory" src="https://github.com/user-attachments/assets/91a173eb-017b-4512-988e-43eeddc3c7d5" />
 <img width="623" height="349" alt="carriers_suppliers" src="https://github.com/user-attachments/assets/b14d63ad-f2df-4c73-8f64-251d1438cccb" />
