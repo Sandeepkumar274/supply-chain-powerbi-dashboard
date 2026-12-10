@@ -48,7 +48,9 @@ Improve SLA Fulfillment: Prioritize Road/Air for time-sensitive orders and expan
 Strengthen Quality Control: Clear the 41 pending SKU inspections, block failed batches (36 SKUs) from dispatch, and initiate a corrective action review with Supplier 5.
 
 Prevent Stockouts: Establish dynamic safety stock and reorder thresholds for high-velocity Skincare and Haircare SKUs currently in Critical Low inventory.
+
 📂 Repository Files
+
 sandeep_kumar_Supply_Chain_Dashboard.pbix — Interactive Power BI Desktop file
 
 sandeep_kumar_Supply_Chain_Report.pdf — Detailed analytical walkthrough and findings
